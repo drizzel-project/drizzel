@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: eb02e5906a056f7b19bb8908ba4d4695
+guid: 2673c910dac17ecc3b928c7034f7df05
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Kaph
+  - Gap Sans
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0
