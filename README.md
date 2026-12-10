@@ -22,7 +22,7 @@ Credits to [v81d](https://github.com/v81d) for designing and animating the water
 
 ### Reporting Issues
 
-To report an issue or bug, visit Drizzel's [issue tracker](https://github.com/Three-A-Productions/drizzel/issues) on GitHub.
+To report an issue or bug, visit Drizzel's [issue tracker](https://github.com/drizzel-project/drizzel/issues) on GitHub.
 
 ### Pull Requests
 
